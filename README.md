@@ -1,44 +1,30 @@
-# Skill Utiliti
+![Skill Utiliti — ferramentas, projetos e exemplos de uso](assets/banner.svg)
 
-![Skill Utiliti — catálogo de ferramentas, ideias e projetos](assets/banner.svg)
+Repositórios favoritos organizados por categoria, com descrições curtas e exemplos de uso.
 
-Meu catálogo de repositórios favoritados no GitHub: descubra o que cada projeto faz, veja demonstrações e encontre uma ideia prática para experimentar.
+## Categorias
 
-**296 repositórios · 15 categorias · Atualizado em 10/12/2026**
+- **[Skills, prompts e ferramentas para programar com IA](#categoria-1)**
+- **[Agentes, assistentes e aplicações de IA](#categoria-2)**
+- **[Design, interfaces e desenvolvimento de apps](#categoria-3)**
+- **[3D, realidade aumentada e criação visual](#categoria-4)**
+- **[macOS, Windows e utilitários de desktop](#categoria-5)**
+- **[iOS, Apple Watch, iPod e modificações de dispositivos](#categoria-6)**
+- **[CarPlay e integração automotiva](#categoria-7)**
+- **[Áudio, vídeo, downloads e mídia](#categoria-8)**
+- **[ESP32, IoT, eletrônica e automação residencial](#categoria-9)**
+- **[Aviação, radares de voo e drones](#categoria-10)**
+- **[Segurança, privacidade e pesquisa de redes](#categoria-11)**
+- **[Web, produtividade, comunicação e infraestrutura](#categoria-12)**
+- **[Educação, dados públicos e projetos brasileiros](#categoria-13)**
+- **[Jogos, emulação e experimentos divertidos](#categoria-14)**
+- **[Meus projetos](#categoria-15)**
 
-Fonte: [favoritos de @mateusfrmacedo](https://github.com/mateusfrmacedo?tab=stars). As descrições resumem os metadados dos projetos e, quando necessário, seus READMEs. Cada repositório aparece uma vez, na categoria mais próxima de sua finalidade principal.
-
-**Como explorar:** escolha uma categoria, veja as imagens de destaque e consulte a coluna **Exemplo de uso**. Os exemplos são sugestões de aplicação; não representam testes executados neste catálogo.
-
-## Índice
-
-- [Skills, prompts e ferramentas para programar com IA](#categoria-1) (28)
-- [Agentes, assistentes e aplicações de IA](#categoria-2) (29)
-- [Design, interfaces e desenvolvimento de apps](#categoria-3) (44)
-- [3D, realidade aumentada e criação visual](#categoria-4) (21)
-- [macOS, Windows e utilitários de desktop](#categoria-5) (40)
-- [iOS, Apple Watch, iPod e modificações de dispositivos](#categoria-6) (19)
-- [CarPlay e integração automotiva](#categoria-7) (6)
-- [Áudio, vídeo, downloads e mídia](#categoria-8) (16)
-- [ESP32, IoT, eletrônica e automação residencial](#categoria-9) (12)
-- [Aviação, radares de voo e drones](#categoria-10) (6)
-- [Segurança, privacidade e pesquisa de redes](#categoria-11) (27)
-- [Web, produtividade, comunicação e infraestrutura](#categoria-12) (18)
-- [Educação, dados públicos e projetos brasileiros](#categoria-13) (7)
-- [Jogos, emulação e experimentos divertidos](#categoria-14) (15)
-- [Meus projetos](#categoria-15) (8)
+---
 
 <a id="categoria-1"></a>
 
 ## Skills, prompts e ferramentas para programar com IA
-
-### Impeccable · design com agentes
-
-[![Demonstração de pbakaus/impeccable](https://raw.githubusercontent.com/pbakaus/impeccable/main/docs/images/readme-with.webp)](https://github.com/pbakaus/impeccable)
-
-Exemplo: pedir ao agente para revisar a hierarquia visual de uma landing page e refinar seu acabamento.
-
-<sub>Imagem do [repositório original](https://github.com/pbakaus/impeccable).</sub>
 
 | Repositório | O que faz | Exemplo de uso |
 | --- | --- | --- |
@@ -70,6 +56,8 @@ Exemplo: pedir ao agente para revisar a hierarquia visual de uma landing page e 
 | [WorldFlowAI/everything-claude-code](https://github.com/WorldFlowAI/everything-claude-code) | Kit de agentes, comandos, skills, regras e hooks para Claude Code. | Adicionar comandos e hooks recorrentes ao ambiente do Claude Code. |
 | [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | Coleção de prompts de sistema e definições de ferramentas de produtos de IA. | Estudar como ferramentas de IA estruturam instruções e chamadas de ferramentas. |
 | [YouMind-OpenLab/awesome-nano-banana-pro-prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) | Biblioteca de prompts com exemplos visuais para geração de imagens com Nano Banana Pro. | Encontrar um prompt de referência para gerar uma imagem de produto. |
+
+---
 
 <a id="categoria-2"></a>
 
@@ -106,6 +94,8 @@ Exemplo: pedir ao agente para revisar a hierarquia visual de uma landing page e 
 | [wobsoriano/hey-muse](https://github.com/wobsoriano/hey-muse) | Adapta o Echo Show 5 para funcionar como interface de voz do agente Muse. | Usar um Echo Show adaptado para conversar por voz com o agente Muse. |
 | [xtekky/gpt4free](https://github.com/xtekky/gpt4free) | Projeto que reúne interfaces e provedores para acessar diferentes modelos de linguagem. | Experimentar uma interface que reúne diferentes provedores de LLMs. |
 | [Yue-Yang/ChatGPT-Siri](https://github.com/Yue-Yang/ChatGPT-Siri) | Atalhos para conversar com a API do ChatGPT usando a Siri. | Fazer uma pergunta por voz à Siri e obter uma resposta pela API do ChatGPT. |
+
+---
 
 <a id="categoria-3"></a>
 
@@ -158,25 +148,11 @@ Exemplo: pedir ao agente para revisar a hierarquia visual de uma landing page e 
 | [WhatsApp/stickers](https://github.com/WhatsApp/stickers) | Exemplos e API para criar pacotes de figurinhas do WhatsApp em iOS e Android. | Criar um pacote de figurinhas com ilustrações próprias para WhatsApp. |
 | [zutrinken/attila](https://github.com/zutrinken/attila) | Tema Attila para blogs na plataforma Ghost. | Aplicar um tema pronto a um blog feito com Ghost. |
 
+---
+
 <a id="categoria-4"></a>
 
 ## 3D, realidade aumentada e criação visual
-
-### Web Ocean · um oceano no navegador
-
-[![Demonstração de Noniv/web-ocean](https://raw.githubusercontent.com/Noniv/web-ocean/main/docs/front.jpg)](https://github.com/Noniv/web-ocean)
-
-Exemplo: explorar renderização de água, ondas e reflexos em tempo real com WebGPU.
-
-<sub>Imagem do [repositório original](https://github.com/Noniv/web-ocean).</sub>
-
-### Gaussian Splatting · fotografias viram cenas 3D
-
-[![Demonstração de graphdeco-inria/gaussian-splatting](https://raw.githubusercontent.com/graphdeco-inria/gaussian-splatting/main/assets/teaser.png)](https://github.com/graphdeco-inria/gaussian-splatting)
-
-Exemplo: fotografar uma cena e reconstruí-la para explorar novos pontos de vista.
-
-<sub>Imagem do [repositório original](https://github.com/graphdeco-inria/gaussian-splatting).</sub>
 
 | Repositório | O que faz | Exemplo de uso |
 | --- | --- | --- |
@@ -202,17 +178,11 @@ Exemplo: fotografar uma cena e reconstruí-la para explorar novos pontos de vist
 | [Yammmma/ImageTrackAR](https://github.com/Yammmma/ImageTrackAR) | Projeto Xcode de realidade aumentada com rastreamento de imagens; sem README disponível na consulta. | Inspecionar o projeto Xcode para estudar rastreamento de imagens em AR. |
 | [yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos) | Coleção de vídeos feitos com Claude e dos prompts usados para criá-los. | Consultar um vídeo e seu prompt para estudar como o efeito foi criado. |
 
+---
+
 <a id="categoria-5"></a>
 
 ## macOS, Windows e utilitários de desktop
-
-### MonitorControl · controles de monitor no Mac
-
-[![Demonstração de MonitorControl/MonitorControl](https://raw.githubusercontent.com/MonitorControl/MonitorControl/main/.github/screenshot.png)](https://github.com/MonitorControl/MonitorControl)
-
-Exemplo: ajustar o brilho de um monitor externo diretamente pelos controles do macOS.
-
-<sub>Imagem do [repositório original](https://github.com/MonitorControl/MonitorControl).</sub>
 
 | Repositório | O que faz | Exemplo de uso |
 | --- | --- | --- |
@@ -257,6 +227,8 @@ Exemplo: ajustar o brilho de um monitor externo diretamente pelos controles do m
 | [Wouter01/MediaMate-Releases](https://github.com/Wouter01/MediaMate-Releases) | Repositório de distribuição de versões do MediaMate; o README não detalha as funcionalidades. | Consultar e baixar uma versão disponibilizada do MediaMate. |
 | [zhuowei/MemojiCatalyst](https://github.com/zhuowei/MemojiCatalyst) | Porta o editor de Memoji do iOS para macOS usando Catalyst. | Editar um Memoji em uma aplicação para Mac. |
 
+---
+
 <a id="categoria-6"></a>
 
 ## iOS, Apple Watch, iPod e modificações de dispositivos
@@ -283,6 +255,8 @@ Exemplo: ajustar o brilho de um monitor externo diretamente pelos controles do m
 | [synackuk/n1ghtshade](https://github.com/synackuk/n1ghtshade) | Utilitário de jailbreak e downgrade para dispositivos iOS de 32 bits. | Estudar o downgrade de um dispositivo iOS antigo compatível. |
 | [Th0rgal/qualcomm-airdrop](https://github.com/Th0rgal/qualcomm-airdrop) | Implementação de AirDrop via AWDL em celulares Android Qualcomm com root. | Experimentar transferência de arquivos por AirDrop em um Android compatível. |
 
+---
+
 <a id="categoria-7"></a>
 
 ## CarPlay e integração automotiva
@@ -295,6 +269,8 @@ Exemplo: ajustar o brilho de um monitor externo diretamente pelos controles do m
 | [rPlayAI/cafari-lite](https://github.com/rPlayAI/cafari-lite) | Componente aberto do Cafari que exibe uma visualização web no CarPlay. | Experimentar a renderização de conteúdo web na tela do CarPlay. |
 | [sa4hnd/YouDash](https://github.com/sa4hnd/YouDash) | Cliente de YouTube para CarPlay com bloqueio de anúncios e interface adaptada. | Exibir a interface do YouTube no CarPlay em uma configuração compatível. |
 | [youcci/playport](https://github.com/youcci/playport) | Receptor de CarPlay que transforma uma tela com navegador em central multimídia. | Transformar uma tela com navegador em uma interface CarPlay. |
+
+---
 
 <a id="categoria-8"></a>
 
@@ -319,17 +295,11 @@ Exemplo: ajustar o brilho de um monitor externo diretamente pelos controles do m
 | [wishval/wamp](https://github.com/wishval/wamp) | Reprodutor de música para macOS inspirado no Winamp. | Ouvir músicas em uma interface de desktop inspirada no Winamp. |
 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | Ferramenta de linha de comando para baixar áudio e vídeo de diversos sites. | Baixar um vídeo próprio ou autorizado para assistir offline. |
 
+---
+
 <a id="categoria-9"></a>
 
 ## ESP32, IoT, eletrônica e automação residencial
-
-### Open Source Rover · robótica para montar
-
-[![Demonstração de nasa-jpl/open-source-rover](https://raw.githubusercontent.com/nasa-jpl/open-source-rover/master/images/lit_up_shot.jpg)](https://github.com/nasa-jpl/open-source-rover)
-
-Exemplo: usar o projeto como referência para montar um rover de seis rodas.
-
-<sub>Imagem do [repositório original](https://github.com/nasa-jpl/open-source-rover).</sub>
 
 | Repositório | O que faz | Exemplo de uso |
 | --- | --- | --- |
@@ -346,17 +316,11 @@ Exemplo: usar o projeto como referência para montar um rover de seis rodas.
 | [Trentct/m5stack-stopwatch-avatar](https://github.com/Trentct/m5stack-stopwatch-avatar) | Avatar procedural animado para o M5Stack StopWatch. | Mostrar um avatar animado em um M5Stack StopWatch. |
 | [Xinyuan-LilyGO/T-Dongle-S3](https://github.com/Xinyuan-LilyGO/T-Dongle-S3) | Arquivos e exemplos da placa LilyGO T-Dongle S3 com ESP32-S3, Wi-Fi, BLE e tela. | Montar um pequeno dispositivo com tela que consulta dados por Wi-Fi. |
 
+---
+
 <a id="categoria-10"></a>
 
 ## Aviação, radares de voo e drones
-
-### Capsule Radar · tráfego aéreo na mesa
-
-[![Demonstração de socquique/capsule-radar](https://raw.githubusercontent.com/socquique/capsule-radar/main/docs/img/device.JPG)](https://github.com/socquique/capsule-radar)
-
-Exemplo: instalar o firmware em um ESP32-S3 e acompanhar os aviões próximos em uma tela circular.
-
-<sub>Imagem do [repositório original](https://github.com/socquique/capsule-radar).</sub>
 
 | Repositório | O que faz | Exemplo de uso |
 | --- | --- | --- |
@@ -366,6 +330,8 @@ Exemplo: instalar o firmware em um ESP32-S3 e acompanhar os aviões próximos em
 | [pattssun/iDrone](https://github.com/pattssun/iDrone) | Controle de drone por gestos das mãos. | Experimentar comandos de drone por gestos em uma área de testes. |
 | [socquique/capsule-radar](https://github.com/socquique/capsule-radar) | Radar ADS-B para ESP32-S3 com tela AMOLED circular e instalação pelo navegador. | Instalar o firmware pelo navegador e acompanhar aeronaves na tela. |
 | [TheJinxNL/ESP32FlightRadar](https://github.com/TheJinxNL/ESP32FlightRadar) | Radar de voos baseado em ESP32 com tela circular. | Montar um radar de voos com ESP32 e tela redonda. |
+
+---
 
 <a id="categoria-11"></a>
 
@@ -401,6 +367,8 @@ Exemplo: instalar o firmware em um ESP32-S3 e acompanhar os aviões próximos em
 | [wpa-2/telegram.py](https://github.com/wpa-2/telegram.py) | Plugin para interagir com o pwnagotchi pelo Telegram. | Consultar o estado do pwnagotchi pelo Telegram. |
 | [xairy/linux-kernel-exploitation](https://github.com/xairy/linux-kernel-exploitation) | Coleção de referências de segurança e exploração de vulnerabilidades do kernel Linux. | Estudar referências de vulnerabilidades do kernel em um ambiente isolado. |
 
+---
+
 <a id="categoria-12"></a>
 
 ## Web, produtividade, comunicação e infraestrutura
@@ -426,6 +394,8 @@ Exemplo: instalar o firmware em um ESP32-S3 e acompanhar os aviões próximos em
 | [Tampa/DirectoryLister](https://github.com/Tampa/DirectoryLister) | Listador de diretórios em PHP para navegar por pastas e arquivos pelo navegador. | Disponibilizar a navegação por uma pasta de arquivos em um servidor web. |
 | [zenhosta/9drive](https://github.com/zenhosta/9drive) | Painel que reúne múltiplas contas Google Drive e distribui arquivos conforme o espaço disponível. | Enviar arquivos para diferentes contas Drive usando um único painel. |
 
+---
+
 <a id="categoria-13"></a>
 
 ## Educação, dados públicos e projetos brasileiros
@@ -439,6 +409,8 @@ Exemplo: instalar o firmware em um ESP32-S3 e acompanhar os aviões próximos em
 | [okfn-brasil/serenata-de-amor](https://github.com/okfn-brasil/serenata-de-amor) | Projeto que usa dados públicos e IA para analisar gastos da administração pública. | Investigar padrões de gastos públicos a partir de dados abertos. |
 | [ReceitaFederal/calculadora-rtc-regime-regular](https://github.com/ReceitaFederal/calculadora-rtc-regime-regular) | API da Receita Federal para calcular tributos da reforma tributária e gerar ou validar dados fiscais. | Integrar o cálculo de CBS e IBS a uma aplicação fiscal. |
 | [resultsystems/school](https://github.com/resultsystems/school) | Sistema de gerenciamento escolar desenvolvido em Laravel e Vue.js. | Estudar ou adaptar um sistema de administração escolar. |
+
+---
 
 <a id="categoria-14"></a>
 
@@ -462,6 +434,8 @@ Exemplo: instalar o firmware em um ESP32-S3 e acompanhar os aviões próximos em
 | [viktorkav/uno-com-escada](https://github.com/viktorkav/uno-com-escada) | Experimento de direção de um Fiat Uno com escada, feito em WebGPU para navegador. | Dirigir um Uno virtual com escada diretamente no navegador. |
 | [willfaust/Madeira](https://github.com/willfaust/Madeira) | Projeto para executar jogos Windows x86-64 no iOS usando FEX-Emu, Wine e DXMT. | Pesquisar a execução de um jogo Windows em um dispositivo iOS compatível. |
 
+---
+
 <a id="categoria-15"></a>
 
 ## Meus projetos
@@ -477,12 +451,8 @@ Exemplo: instalar o firmware em um ESP32-S3 e acompanhar os aviões próximos em
 | [mateusfrmacedo/radiocar](https://github.com/mateusfrmacedo/radiocar) | Interface de rádio automotivo retrô para o Spotify. | Reproduzir uma interface de rádio de carro antigo para o Spotify. |
 | [mateusfrmacedo/SorteioEdu](https://github.com/mateusfrmacedo/SorteioEdu) | Site de sorteios em HTML, CSS e JavaScript para exibição em eventos e telões. | Realizar um sorteio com resultado animado em um telão. |
 
-## Sobre as imagens e os exemplos
+## Sobre o catálogo
 
-As imagens de destaque pertencem aos respectivos projetos e são carregadas dos repositórios originais. Clique em uma imagem para abrir o projeto. O banner deste catálogo foi criado para o Skill Utiliti.
+Fonte: [favoritos de @mateusfrmacedo](https://github.com/mateusfrmacedo?tab=stars), consultados em 10/12/2026. A lista não é sincronizada automaticamente.
 
-Cada exemplo apresenta uma possibilidade de uso, sujeita aos requisitos e à compatibilidade documentados pelo autor.
-
-## Sobre este catálogo
-
-Esta lista registra os favoritos consultados em 10/12/2026 e não é sincronizada automaticamente. Projetos marcados como **arquivados** estavam nesse estado na consulta. Compatibilidade, instalação e licenciamento devem ser conferidos no repositório de origem.
+As descrições resumem os projetos; os exemplos sugerem possibilidades de uso. Consulte os repositórios originais para requisitos, compatibilidade e licenciamento. **Arquivado** indica o estado do projeto na consulta.
