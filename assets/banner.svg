@@ -1,12 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
-<title id="title">Skill Utiliti</title><desc id="desc">296 projetos, 15 categorias e ideias para colocar em prática.</desc>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101d38"/><stop offset="1" stop-color="#0b1220"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#233553" stroke-width="1"/></pattern></defs>
-<rect width="1280" height="420" rx="24" fill="url(#bg)"/><rect width="1280" height="420" rx="24" fill="url(#grid)" opacity=".5"/>
-<rect x="56" y="52" width="206" height="32" rx="16" fill="#1b3c48"/><text x="159" y="74" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2" fill="#7de4c7">FAVORITOS DO GITHUB</text>
-<text x="56" y="164" font-family="Arial,sans-serif" font-size="68" font-weight="700" fill="#f6f8ff">Skill Utiliti<tspan fill="#7de4c7">.</tspan></text>
-<text x="58" y="210" font-family="Arial,sans-serif" font-size="23" fill="#b5c4dc">Ferramentas para descobrir. Ideias para experimentar.</text>
-<text x="58" y="272" font-family="Arial,sans-serif" font-size="18" fill="#b5c4dc"><tspan fill="#ffffff" font-weight="700">296</tspan> projetos <tspan dx="18" fill="#7de4c7">/</tspan><tspan dx="18" fill="#ffffff" font-weight="700">15</tspan> categorias <tspan dx="18" fill="#7de4c7">/</tspan><tspan dx="18">Exemplos de uso</tspan></text>
-<text x="58" y="363" font-family="Arial,sans-serif" font-size="16" fill="#8195b6">Curadoria de @mateusfrmacedo</text>
-<g transform="translate(870 65)"><rect x="18" y="0" width="306" height="274" rx="20" fill="#15233b" stroke="#30435f"/><circle cx="44" cy="27" r="5" fill="#ff8d99"/><circle cx="62" cy="27" r="5" fill="#ffd181"/><circle cx="80" cy="27" r="5" fill="#7de4c7"/>
-<path d="M42 50H300" stroke="#30435f"/><text x="42" y="105" font-family="monospace" font-size="33" font-weight="700" fill="#7de4c7">&lt;ideia /&gt;</text>
-<path d="M44 138H250M44 160H190M44 182H226" stroke="#506a91" stroke-width="8" stroke-linecap="round"/><rect x="42" y="215" width="128" height="34" rx="8" fill="#7de4c7"/><text x="106" y="237" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#102433">EXPERIMENTAR</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="280" viewBox="0 0 1280 280" role="img" aria-labelledby="title desc">
+<title id="title">Skill Utiliti</title>
+<desc id="desc">Ferramentas, projetos e exemplos de uso.</desc>
+<rect width="1280" height="280" rx="20" fill="#101b2d"/>
+<rect x="64" y="68" width="5" height="144" rx="2.5" fill="#76dcc0"/>
+<text x="100" y="143" font-family="Arial,Helvetica,sans-serif" font-size="62" font-weight="700" fill="#f5f7fb">Skill Utiliti</text>
+<text x="103" y="190" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#b7c5d8">Ferramentas, projetos e exemplos de uso.</text>
+</svg>
