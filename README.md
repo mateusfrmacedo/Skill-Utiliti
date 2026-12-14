@@ -18,7 +18,6 @@ Repositórios favoritos organizados por categoria, com descrições curtas e exe
 - **[Web, produtividade, comunicação e infraestrutura](#categoria-12)**
 - **[Educação, dados públicos e projetos brasileiros](#categoria-13)**
 - **[Jogos, emulação e experimentos divertidos](#categoria-14)**
-- **[Meus projetos](#categoria-15)**
 
 ---
 
@@ -435,20 +434,4 @@ Repositórios favoritos organizados por categoria, com descrições curtas e exe
 | **Madeira** | [GitHub](https://github.com/willfaust/Madeira) | Projeto para executar jogos Windows x86-64 no iOS usando FEX-Emu, Wine e DXMT. | Pesquisar a execução de um jogo Windows em um dispositivo iOS compatível. |
 
 ---
-
-<a id="categoria-15"></a>
-
-## Meus projetos
-
-| Nome da skill ou projeto | Repositório | Para que serve e utilidade | Exemplo de uso |
-| --- | --- | --- | --- |
-| **bot-whatsapp-sme** | [GitHub](https://github.com/mateusfrmacedo/bot-whatsapp-sme) | Bot de WhatsApp da SEC, conforme a descrição do repositório. | Consultar a implementação do bot de WhatsApp da SEC. |
-| **drone3D** | [GitHub](https://github.com/mateusfrmacedo/drone3D) | Aplicativo nativo de macOS que transforma fotografias em modelos 3D USDZ com RealityKit. | Transformar fotos de um objeto em um modelo 3D texturizado. |
-| **FlightDot** | [GitHub](https://github.com/mateusfrmacedo/FlightDot) | Radar ADS-B ao vivo para ESP32-S3 com tela AMOLED, busca de voos e atualização OTA. | Exibir aeronaves próximas em um pequeno radar de mesa. |
-| **mateusfrmacedo.github.io** | [GitHub](https://github.com/mateusfrmacedo/mateusfrmacedo.github.io) | Código do meu site pessoal no GitHub Pages. | Usar o projeto como referência de site pessoal no GitHub Pages. |
-| **ProjetoArvore** | [GitHub](https://github.com/mateusfrmacedo/ProjetoArvore) | Sistema de solicitações de impressão para escolas integrado a Google Drive e Google Sheets. | Receber pedidos de impressão de professores e registrá-los em planilhas. |
-| **qrcode** | [GitHub](https://github.com/mateusfrmacedo/qrcode) | Site para geração de QR Codes. | Gerar um QR Code que abre o endereço de um site. |
-| **radiocar** | [GitHub](https://github.com/mateusfrmacedo/radiocar) | Interface de rádio automotivo retrô para o Spotify. | Reproduzir uma interface de rádio de carro antigo para o Spotify. |
-| **SorteioEdu** | [GitHub](https://github.com/mateusfrmacedo/SorteioEdu) | Site de sorteios em HTML, CSS e JavaScript para exibição em eventos e telões. | Realizar um sorteio com resultado animado em um telão. |
-
 
