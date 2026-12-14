@@ -451,8 +451,4 @@ Repositórios favoritos organizados por categoria, com descrições curtas e exe
 | **radiocar** | [GitHub](https://github.com/mateusfrmacedo/radiocar) | Interface de rádio automotivo retrô para o Spotify. | Reproduzir uma interface de rádio de carro antigo para o Spotify. |
 | **SorteioEdu** | [GitHub](https://github.com/mateusfrmacedo/SorteioEdu) | Site de sorteios em HTML, CSS e JavaScript para exibição em eventos e telões. | Realizar um sorteio com resultado animado em um telão. |
 
-## Sobre o catálogo
 
-Fonte: [favoritos de @mateusfrmacedo](https://github.com/mateusfrmacedo?tab=stars), consultados em 10/12/2026. A lista não é sincronizada automaticamente.
-
-As descrições resumem os projetos; os exemplos sugerem possibilidades de uso. Consulte os repositórios originais para requisitos, compatibilidade e licenciamento. **Arquivado** indica o estado do projeto na consulta.
