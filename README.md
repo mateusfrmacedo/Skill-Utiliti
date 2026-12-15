@@ -1,12 +1,13 @@
 ![Skill Utiliti — ferramentas, projetos e exemplos de uso](assets/banner.svg)
 
-Repositórios favoritos organizados por categoria, com descrições curtas e exemplos de uso.
+Repositórios organizados por categoria, com descrições curtas e exemplos de uso.
 
 ## Categorias
 
 - **[Skills, prompts e ferramentas para programar com IA](#categoria-1)**
 - **[Agentes, assistentes e aplicações de IA](#categoria-2)**
 - **[Design, interfaces e desenvolvimento de apps](#categoria-3)**
+- **[Animação e motion graphics para agentes de IA](#categoria-animacao)**
 - **[3D, realidade aumentada e criação visual](#categoria-4)**
 - **[macOS, Windows e utilitários de desktop](#categoria-5)**
 - **[iOS, Apple Watch, iPod e modificações de dispositivos](#categoria-6)**
@@ -146,6 +147,30 @@ Repositórios favoritos organizados por categoria, com descrições curtas e exe
 | **Hackers** | [GitHub](https://github.com/weiran/Hackers) | Leitor de Hacker News para iOS escrito em Swift. | Ler as notícias do Hacker News em uma interface nativa de iPhone. |
 | **stickers** | [GitHub](https://github.com/WhatsApp/stickers) | Exemplos e API para criar pacotes de figurinhas do WhatsApp em iOS e Android. | Criar um pacote de figurinhas com ilustrações próprias para WhatsApp. |
 | **attila** | [GitHub](https://github.com/zutrinken/attila) | Tema Attila para blogs na plataforma Ghost. | Aplicar um tema pronto a um blog feito com Ghost. |
+
+---
+
+<a id="categoria-animacao"></a>
+
+## Animação e motion graphics para agentes de IA
+
+Skills e bibliotecas para criar vídeos, animar interfaces e produzir gráficos por código com o apoio de agentes.
+
+| Nome da skill ou projeto | Repositório | Para que serve e utilidade | Exemplo de uso |
+| --- | --- | --- | --- |
+| **Remotion Agent Skills** | [GitHub](https://github.com/remotion-dev/skills) | Skills que orientam agentes na criação, animação e renderização de vídeos em projetos Remotion. | Pedir ao agente um vídeo de apresentação de um app, com títulos animados e legendas. |
+| **Motion Canvas** | [GitHub](https://github.com/motion-canvas/motion-canvas) | Criação de animações programáticas em TypeScript, útil para vídeos explicativos e visualização de conceitos. | Pedir ao agente uma animação que explique, passo a passo, como funciona um algoritmo de ordenação. |
+| **Motion** | [GitHub](https://github.com/motiondivision/motion) | Biblioteca de animação para React e JavaScript, útil para transições e interações em interfaces web. | Pedir ao agente um menu que abre suavemente e cartões que se reorganizam com animação. |
+| **Ola** | [GitHub](https://github.com/franciscop/ola) | Interpola valores numéricos suavemente, útil para movimentação e transições que acompanham mudanças de dados. | Pedir ao agente um indicador que acompanhe um valor atualizado sem saltos bruscos. |
+| **Anime.js** | [GitHub](https://github.com/juliangarnier/anime) | Motor de animação JavaScript para coordenar propriedades, elementos e sequências visuais. | Pedir ao agente uma abertura de página com textos, formas e elementos SVG animados em sequência. |
+| **Manim Community** | [GitHub](https://github.com/ManimCommunity/manim) | Framework Python para produzir animações matemáticas e explicações visuais de conceitos. | Pedir ao agente um vídeo que mostre uma função sendo desenhada no plano cartesiano. |
+| **Shifty** | [GitHub](https://github.com/jeremyckahn/shifty) | Motor de interpolação e animação em TypeScript para controlar mudanças de valores com curvas de aceleração. | Pedir ao agente um contador que avance suavemente até o resultado de uma simulação. |
+| **Two.js** | [GitHub](https://github.com/jonobr1/two.js) | API de desenho 2D para a web, útil para criar e animar formas vetoriais com diferentes renderizadores. | Pedir ao agente uma ilustração geométrica animada com círculos, linhas e curvas. |
+| **Lottie Web** | [GitHub](https://github.com/airbnb/lottie-web) | Reproduz na web animações exportadas em formato Lottie, útil para integrar motion design a interfaces. | Pedir ao agente que integre uma animação Lottie de confirmação após o envio de um formulário. |
+| **TweenJS** | [GitHub](https://github.com/CreateJS/TweenJS) | Biblioteca JavaScript para interpolar propriedades e encadear animações, integrante do CreateJS. | Pedir ao agente uma peça de jogo que se mova, pause e desapareça em uma sequência animada. |
+| **LUME** | [GitHub](https://github.com/lume/lume) | Elementos HTML para construir cenas 3D aceleradas por GPU, úteis para experiências visuais na web. | Pedir ao agente uma cena com um objeto 3D que gire e reaja ao movimento do ponteiro. |
+| **gifenc** | [GitHub](https://github.com/mattdesl/gifenc) | Codificador de GIFs em JavaScript para transformar quadros de imagem em animações exportáveis. | Pedir ao agente que exporte os quadros de uma animação de canvas como um GIF. |
+| **Konva** | [GitHub](https://github.com/konvajs/konva) | Framework Canvas 2D para gráficos interativos, com eventos, transformações, animações e exportação. | Pedir ao agente um editor visual em que seja possível arrastar, redimensionar e animar objetos. |
 
 ---
 
